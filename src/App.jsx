@@ -9,6 +9,9 @@ import About from './About';
 import Contact from './Contact';
 import Login from './Login';
 import ProductDetails from './ProductDetails';
+import ProductPage1 from './ProductPage1';
+import ProductPage2 from './ProductPage2';
+import ProductPage3 from './ProductPage3';
 import Footer from './Footer';
 
 const App = () => {
@@ -23,6 +26,9 @@ const App = () => {
             <Route path="/contact" element={<Contact />} />
             <Route path="/login" element={<Login />} />
             <Route path="/product/:id" element={<ProductDetails />} />
+            <Route path="/products1" element={<ProductPage1 />} />
+            <Route path="/products2" element={<ProductPage2 />} />
+            <Route path="/products3" element={<ProductPage3 />} />
           </Routes>
           <Footer />
         </Router>

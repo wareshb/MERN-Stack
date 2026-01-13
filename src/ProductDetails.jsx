@@ -1,6 +1,6 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { products } from './data';
+import { products, products1, products2, products3 } from './data';
 import { useCart } from './context/CartContext.jsx';
 import { useTheme } from './context/ThemeContext.jsx';
 
@@ -9,8 +9,8 @@ const ProductDetails = () => {
     const { addToCart } = useCart();
     const { isDarkMode } = useTheme();
 
-    const product = products.find(p => p.id === parseInt(id));
-
+    const allProducts = [...products, ...products1, ...products2, ...products3];
+    const product = allProducts.find(p => p.id === parseInt(id));
     if (!product) {
         return (
             <div className={`container py-5 text-center ${isDarkMode ? 'text-white' : ''}`}>
