@@ -67,7 +67,8 @@ const Navbar = () => {
                   )}
                 </button>
 
-                <Link to="/login" className="btn btn-warning btn-sm ms-3 px-4 rounded-pill fw-bold text-dark shadow-sm">Login</Link>
+                <Link to="/signup" className="btn btn-outline-warning btn-sm ms-3 px-4 rounded-pill fw-bold shadow-sm">Signup</Link>
+                <Link to="/login" className="btn btn-warning btn-sm ms-2 px-4 rounded-pill fw-bold text-dark shadow-sm">Login</Link>
               </div>
             </ul>
           </div>

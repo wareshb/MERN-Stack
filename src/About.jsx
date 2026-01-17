@@ -2,9 +2,9 @@ import React from 'react';
 
 const About = () => {
     const team = [
-        { id: 1, name: "Ali Ahmed", role: "CEO", img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&h=400&auto=format&fit=crop" },
-        { id: 2, name: "Sara Salem", role: "Design Lead", img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=400&h=400&auto=format&fit=crop" },
-        { id: 3, name: "Omar Khalid", role: "Developer", img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&h=400&auto=format&fit=crop" }
+        { id: 1, name: "Bashar Alwaresh", role: "CEO", img: "/image/Bashar Alwaresh.jpg" },
+        { id: 2, name: "Affaq Khan", role: "Design Lead", img: "/image/affaq khan.png" },
+        { id: 3, name: "ellon mask", role: "Developer", img: "/image/ellon mask.png" }
     ];
 
     return (
@@ -19,7 +19,7 @@ const About = () => {
             <div className="container">
                 <div className="row align-items-center mb-5">
                     <div className="col-md-6">
-                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Our Story" className="img-fluid rounded shadow-lg" />
+                        <img src="https://swyply.com/wp-content/uploads/2024/08/Programmers-discussing-technology-stack-choices-in-the-development-team-1536x1024.jpg" alt="Our Tech Team" className="img-fluid rounded shadow-lg" />
                     </div>
                     <div className="col-md-6 mt-4 mt-md-0">
                         <h2 className="section-title mb-4">Our Tech Journey</h2>

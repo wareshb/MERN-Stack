@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const Login = () => {
     return (
@@ -55,7 +56,7 @@ const Login = () => {
                                     </div>
 
                                     <p className="text-center mt-4 small text-muted">
-                                        Don't have an account? <a href="#" className="text-warning fw-bold text-decoration-none">Create Account</a>
+                                        Don't have an account? <Link to="/signup" className="text-warning fw-bold text-decoration-none">Create Account</Link>
                                     </p>
                                 </form>
                             </div>

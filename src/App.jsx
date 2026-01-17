@@ -8,6 +8,7 @@ import Home from './Home';
 import About from './About';
 import Contact from './Contact';
 import Login from './Login';
+import Signup from './Signup';
 import ProductDetails from './ProductDetails';
 import ProductPage1 from './ProductPage1';
 import ProductPage2 from './ProductPage2';
@@ -25,6 +26,7 @@ const App = () => {
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/login" element={<Login />} />
+            <Route path="/signup" element={<Signup />} />
             <Route path="/product/:id" element={<ProductDetails />} />
             <Route path="/products1" element={<ProductPage1 />} />
             <Route path="/products2" element={<ProductPage2 />} />
